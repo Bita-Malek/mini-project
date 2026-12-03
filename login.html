@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+<link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<header>
+<button id="mode">mode</button>
+<div class="language-menu">
+    <button id="language">language</button>
+    <div id="languages">  
+    <button>فارسی</button>
+    <button>English</button>
+  </div>
+</div>
+
+ 
+</header>
+<div class="login-form"> 
+    <h1>Welcome</h1> 
+     <form id="loginForm" method="POST" >
+         <input class="inputEmail" type="email" placeholder="Email">
+         <input class="inputPass" type="password" placeholder="Password">
+         <button class="signIn" type="submit" >sign in</button>
+    </form>
+   
+    <div class="login-options">
+       <div class="remember-me">
+            <input type="checkbox" id="remember">
+            <label for="remember">Remember me</label>
+    </div>
+       <div  class="forgotPass" >
+        <p >Forgot password?</p>
+       </div>
+    </div>
+   
+    <p id="error"></p>
+    <div class="or-login">
+    <span>Or login with</span>
+</div>
+    <button class="Google" type="button">
+        <img src="google.png" alt="Google">
+        Google</button>
+    <button class="apple" type="button">
+        <img src="apple.png" alt="Apple">
+        Apple</button>
+        <p class="sign-up">Don't have an account? <span>Sign Up now</span></p>
+</div>
+<script src="login.js"></script>
+</body>
+</html>
